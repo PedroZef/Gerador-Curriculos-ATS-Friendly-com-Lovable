@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data: blob:;">
+  <meta name="description" content="Gerador de Currículos ATS Friendly - Crie currículos otimizados para recrutadores e sistemas ATS com segurança e design responsivo.">
+  <title>Gerador de Currículos ATS Friendly</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <button id="btn-toggle-sidebar" class="mobile-toggle-btn btn ghost sm" type="button" aria-label="Alternar formulário de dados no mobile">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        <span class="mobile-toggle-text">Dados</span>
+      </button>
+      <div class="logo" aria-hidden="true">CV</div>
+      <div class="brand-text">
+        <h1>Gerador de Currículos ATS Friendly</h1>
+        <p>Currículos prontos para robôs e recrutadores</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <label class="tpl-label">Modelo
+        <select id="template-select" class="select" aria-label="Selecione o modelo do currículo"></select>
+      </label>
+      <button id="btn-sample" class="btn ghost" type="button">Carregar exemplo</button>
+      <button id="btn-format" class="btn ghost" type="button">Formatar automaticamente</button>
+      <button id="btn-clear" class="btn ghost" type="button">Limpar</button>
+      <button id="btn-pdf" class="btn primary" type="button" title="Baixa um PDF com texto vetorial e selecionável, ideal para extração por ATS.">Baixar PDF</button>
+    </div>
+  </header>
+
+  <div id="sidebar-overlay" class="sidebar-overlay" aria-hidden="true"></div>
+
+  <div class="layout">
+    <aside id="app-sidebar" class="sidebar">
+      <div class="sidebar-mobile-header">
+        <h2>Preencher Dados</h2>
+        <button id="btn-close-sidebar" class="btn ghost sm icon-only" type="button" aria-label="Fechar painel de dados">✕</button>
+      </div>
+      <div id="form-root"></div>
+    </aside>
+
+    <main class="workspace">
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="preview" type="button" role="tab" aria-selected="true" aria-controls="tab-preview">Pré-visualização</button>
+        <button class="tab" data-tab="ats" type="button" role="tab" aria-selected="false" aria-controls="tab-ats">
+          Análise ATS <span id="ats-badge" class="badge hidden"></span>
+        </button>
+        <div class="toolbar">
+          <span id="save-status" class="save-status" aria-live="polite"></span>
+          <button id="btn-print" class="btn ghost sm" type="button">Imprimir</button>
+          <button id="btn-txt" class="btn ghost sm" type="button">Baixar .txt</button>
+        </div>
+      </div>
+
+      <section id="tab-preview" class="tab-panel active" role="tabpanel">
+        <div class="scroll-x">
+          <div id="resume-paper" class="resume-paper"></div>
+        </div>
+      </section>
+
+      <section id="tab-ats" class="tab-panel" role="tabpanel"></section>
+    </main>
+  </div>
+
+  <footer class="app-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="footer-logo" aria-hidden="true">CV</span>
+        <span class="footer-title">Gerador de Currículos ATS Friendly</span>
+      </div>
+      <div class="footer-copyright">
+        <p>&copy; 2026 <strong>Pedro Zeferino da Silva</strong>. Todos os direitos reservados.</p>
+      </div>
+      <div class="footer-badges">
+        <span class="badge-tech">Design System &amp; Mobile Ready</span>
+        <span class="badge-ats">100% ATS Safe</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.12/pdfmake.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.12/vfs_fonts.js" defer></script>
+  <script src="js/constants.js" defer></script>
+  <script src="js/templates.js" defer></script>
+  <script src="js/ats.js" defer></script>
+  <script src="js/autoformat.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
