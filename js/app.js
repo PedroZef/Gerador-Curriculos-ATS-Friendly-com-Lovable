@@ -41,74 +41,93 @@
   function sampleData() {
     return {
       general: {
-        name: 'Mariana Oliveira Santos',
-        title: 'Desenvolvedora Front-End Sênior',
-        email: 'mariana.oliveira@email.com',
-        phone: '(11) 98765-4321',
-        location: 'São Paulo - SP',
-        linkedin: 'linkedin.com/in/marianaoliveira',
-        github: 'github.com/marianaoliveira',
-        website: 'marianaoliveira.dev'
+        name: 'Pedro Zeferino da Silva',
+        title: 'Desenvolvedor Front-End Júnior',
+        email: 'zeferinopedro30@gmail.com',
+        phone: '(12) 98815-7161',
+        location: 'São José dos Campos - SP',
+        linkedin: 'linkedin.com/in/pedro-zeferino-da-silva-625394330',
+        github: 'github.com/PedroZef',
+        website: 'portfoliopedrozef.vercel.app'
       },
-      summary: 'Desenvolvedora Front-End Sênior com mais de 7 anos de experiência criando sistemas web de alta performance, seguros e acessíveis (WCAG 2.1). Especialista no ecossistema React, TypeScript, Next.js e Arquitetura Micro Front-End. Histórico comprovado de liderança técnica, otimização de performance com redução de 60% no tempo de carregamento e aumento de 25% na taxa de conversão em plataformas e-commerce e SaaS.',
+      summary: 'Profissional com experiência atuando como desenvolvedor Front-End Júnior. Destaques: HTML, CSS, JavaScript, React, Git, GitHub, Responsive Design, Figma, Metodologias Ágeis, SEO básico. Desenvolvi página web de portfólio com HTML, CSS e JavaScript responsivo. Especialista em APIs e sistemas de software com foco em usabilidade, aplicando metodologias ágeis e versionamento contínuo.',
       experience: [
         {
-          company: 'TechSolutions Brasil',
-          role: 'Desenvolvedora Front-End Sênior / Liderança Técnica',
-          location: 'São Paulo - SP',
-          start: '03/2022',
+          company: 'FAT - Fundação ao Apoio à Tecnologia',
+          role: 'Estudante Desenvolvimento de Sistemas',
+          location: 'São José dos Campos - SP',
+          start: '03/2025',
           end: '',
           current: true,
-          bullets: 'Liderei a migração de um sistema monolítico legado para React e TypeScript, reduzindo o tempo de resposta em 40%\nImplementei design system escalável com Storybook e CSS customizado utilizado por 6 squads interdisciplinares\nReduzi o LCP (Largest Contentful Paint) de 5.8s para 1.6s aplicando lazy loading, code splitting e otimização de imagens\nMentorei 4 desenvolvedores júniores e plenos, elevando a produtividade da equipe em 30%\nAutomatizei a esteira de testes com Jest e React Testing Library, garantindo 92% de cobertura de código\nEstruturei arquitetura Micro Front-End com Module Federation diminuindo dependências de deploy\nCriei documentação técnica e guias de onboarding, reduzindo o tempo de ambientação de novos devs em 50%'
+          bullets: 'HTML, CSS, JavaScript, React, Git, GitHub, Responsive Design, Figma, Metodologias Ágeis, SEO básico\nDesenvolvimento de sistemas web com foco em usabilidade e acessibilidade\nAplicação de metodologias ágeis e versionamento contínuo com Git/GitHub\nProjeto em bootcamp (DIO + Santander) com entrega de aplicação React consumindo API REST'
         },
         {
-          company: 'Agência Digital Nova',
-          role: 'Desenvolvedora Front-End Pleno',
-          location: 'Remoto',
-          start: '01/2020',
-          end: '02/2022',
+          company: 'Santander Bootcamp - DIO',
+          role: 'Projeto em bootcamp',
+          location: 'São José dos Campos - SP',
+          start: '06/2025',
+          end: '12/2025',
           current: false,
-          bullets: 'Desenvolvi mais de 35 aplicações web responsivas e acessíveis em conformidade com as diretrizes WCAG 2.1 AA\nIntegrei APIs RESTful e GraphQL consumindo dados em tempo real com React Query e WebSockets\nAumentei a conversão dos funis de checkout em 18% com implementação de testes A/B estratégicos\nOtimizei a infraestrutura de build com Vite e Webpack, reduzindo o tempo de compilação em 50%\nConduzi auditoria contínua de acessibilidade (Lighthouse e axe-core), corrigindo falhas de navegação via teclado\nImplementei integração contínua (CI/CD) com GitHub Actions e Vercel para deploys automáticos em homologação\nRefatorei consultas GraphQL e otimizei caching, reduzindo o tempo de resposta das APIs em 30%'
-        },
-        {
-          company: 'SoftWeb Sistemas',
-          role: 'Desenvolvedora Web Front-End Júnior',
-          location: 'São Paulo - SP',
-          start: '06/2018',
-          end: '12/2019',
-          current: false,
-          bullets: 'Construí dashboards interativos com JavaScript moderno (ES6+), HTML5 e CSS3 responsivo\nParticipei da criação de componentes reutilizáveis e manutenção de estilos globais de interface\nRefatorei requisições HTTP reduzindo o volume de dados trafegados em 25%\nColaborei ativamente em ritos ágeis (Scrum/Kanban) com alinhamentos diários e revisões de código\nImplementei melhorias de acessibilidade (WCAG 2.1) nos dashboards, garantindo navegação completa por teclado\nAtuei no suporte a incidentes e correções rápidas, mantendo 99% de disponibilidade dos sistemas'
+          bullets: 'Desenvolvi página web de portfólio com HTML, CSS e JavaScript responsivo\nEntreguei projeto final de aplicação com React consumindo API REST\nApliquei metodologia ágil em dupla, com revisão de código via Git e GitHub\nOtimizei o carregamento de imagens, reduzindo o tempo de abertura em 40%'
         }
       ],
       education: [
         {
-          school: 'Universidade de São Paulo (USP)',
-          degree: 'Bacharelado',
-          field: 'Ciência da Computação',
-          start: '02/2014',
-          end: '12/2018',
-          description: 'Trabalho de Conclusão sobre Otimização de Performance em Aplicações Web SPA.'
+          school: 'FAT - Fundação ao Apoio à Tecnologia',
+          degree: 'Curso Técnico',
+          field: 'Desenvolvimento de Sistemas',
+          start: '03/2025',
+          end: '11/2026',
+          description: 'Em andamento. Foco em programação e desenvolvimento de sistemas.'
+        },
+        {
+          school: 'IFSP - Instituto Federal do Estado de São Paulo',
+          degree: 'Técnico',
+          field: 'Informática para Internet',
+          start: '07/2013',
+          end: '12/2015',
+          description: 'EAD - À distância.'
         }
       ],
-      skills: ['React', 'TypeScript', 'JavaScript (ES6+)', 'Next.js', 'HTML5', 'CSS3', 'Node.js', 'GraphQL', 'REST API', 'Git', 'Jest', 'React Testing Library', 'Storybook', 'Acessibilidade (WCAG 2.1)', 'SEO', 'Vite', 'CI/CD'],
+      skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Git', 'GitHub', 'Responsive Design', 'Figma', 'Metodologias Ágeis', 'SEO básico', 'Node.js', 'TypeScript', 'Java', 'C#', 'APIs REST', 'Scrum/Kanban'],
       languages: [
         { name: 'Português', level: 'Nativo' },
-        { name: 'Inglês', level: 'Avançado (C1)' },
-        { name: 'Espanhol', level: 'Intermediário (B2)' }
+        { name: 'Inglês', level: 'Básico' }
       ],
       certifications: [
-        { name: 'AWS Certified Cloud Practitioner', issuer: 'Amazon Web Services (AWS)', year: '2024' },
-        { name: 'Meta Front-End Developer Professional Certificate', issuer: 'Meta / Coursera', year: '2023' },
-        { name: 'Certificação Avançada em React e TypeScript', issuer: 'Alura', year: '2023' },
-        { name: 'Especialista em Acessibilidade Web (WCAG 2.1)', issuer: 'W3C Brasil / WebAIM', year: '2022' },
-        { name: 'Google UX Design Professional Certificate', issuer: 'Google / Coursera', year: '2024' }
+        { name: 'Oracle Next Education F2 T6 Front-end', issuer: 'Oracle + Alura', year: '2024' },
+        { name: 'Certificação Avançada em React', issuer: 'Alura', year: '2024' }
       ],
       projects: [
         {
-          name: 'Dashboard de Análises em Tempo Real',
-          role: 'Desenvolvedora Lead Front-End',
-          link: 'github.com/marianaoliveira/dashboard',
-          bullets: 'Construí dashboard corporativo com Next.js, WebSockets e Recharts consumindo mais de 15 mil eventos/segundo\nMantive 98% de cobertura de testes end-to-end com Playwright e Jest'
+          name: 'Site de Portfólio',
+          role: 'Desenvolvedor Front-End',
+          link: 'github.com/PedroZef/alura-imersao-tech_2026',
+          bullets: 'Construí site responsivo com HTML5, CSS3 e JavaScript puro\nOtimizei o carregamento de imagens, reduzindo o tempo de abertura em 40%'
+        },
+        {
+          name: 'Portfólio Pessoal',
+          role: 'Desenvolvedor Front-End',
+          link: 'portfoliopedrozef.vercel.app',
+          bullets: 'Portfolio pessoal construído com React 19 + Vite + TypeScript e CSS puro\nTema dark e dados centralizados em src/data/*.ts\nConsumo de API REST para listagem de projetos'
+        },
+        {
+          name: 'Podcast Manager',
+          role: 'Desenvolvedor Full-Stack',
+          link: 'github.com/PedroZef',
+          bullets: 'API e aplicação inspirada na interface da Netflix para categorização e streaming de podcasts\nNode.js e TypeScript com foco em tipagem estática e escalabilidade'
+        },
+        {
+          name: 'E-Commerce Platform',
+          role: 'Desenvolvedor Backend',
+          link: 'github.com/PedroZef',
+          bullets: 'Sistema completo de e-commerce com carrinho de compras\nRegras de negócio no checkout e catálogo modular de produtos\nImplementado em Java com POO'
+        },
+        {
+          name: 'Credit Card Validator',
+          role: 'Desenvolvedor Desktop',
+          link: 'github.com/PedroZef',
+          bullets: 'Aplicação desktop que processa e valida algoritmos de identificação de bandeiras de cartões\nDesenvolvido em .NET e C# com processamento em tempo real'
         }
       ]
     };

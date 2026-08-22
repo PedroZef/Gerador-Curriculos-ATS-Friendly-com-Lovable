@@ -157,7 +157,7 @@ Tudo é salvo automaticamente no navegador (localStorage). Para começar do zero
 
 - **Novo módulo `js/constants.js`**: regex de símbolos bloqueados unificado (antes duplicado entre `ats.js` e `autoformat.js`, com risco de divergência)
 - **`defer` em todos os scripts** do `index.html` — carregamento não bloqueia o primeiro paint
-- **Sanitização do localStorage**: dados salvos corrompidos (arrays/objetos inválidos) não quebram mais o app; template inválido volta para o padrão
+- **Sanitização do localStorage**: dados salvos corrompidos (arrays/objetos inválidos) não quebram mais o app; template inválidoExperiências descritas em bullets (6+) volta para o padrão
 - **`renderForm` refatorado** em funções dedicadas por seção (`expCard`, `eduCard`, `sectionSkills`, etc.) — HTML idêntico ao original, manutenção muito mais fácil
 - **Migração completa de `var` → `const`/`let`** em todos os módulos
 - **Dados de exemplo enriquecidos**: 6+ bullets por experiência e 5 certificações — o exemplo pontua **100/100** na análise ATS

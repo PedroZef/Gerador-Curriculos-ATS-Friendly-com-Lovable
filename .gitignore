@@ -39,3 +39,7 @@ out/
 *.tsbuildinfo
 .cache/
 .temp/
+
+# Graphify (grafo de conhecimento local)
+graphify-out/
+docs/
