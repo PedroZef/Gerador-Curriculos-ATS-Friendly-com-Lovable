@@ -18,23 +18,28 @@ App 100% estático — HTML, CSS e JavaScript puros, sem build, sem backend, sem
   - `Imprimir` — fidelidade visual ao modelo escolhido (Salvar como PDF no diálogo de impressão)
   - `Baixar .txt` — versão em texto puro
 - **Salvamento automático** no navegador (localStorage) — seus dados ficam salvos entre sessões
+- **Dados de exemplo completos**: currículo modelo com 5 projetos, 2 formações, 2 certificações e 16 habilidades
 - Validação de nome de arquivo (remove caracteres inválidos), aviso de conteúdo com mais de 1 página, detecção de símbolos e emojis
 
 ## Estrutura do projeto
 
 ```
-├── index.html            # Página única (UI + carregamento dos scripts)
+├── AGENTS.md              # Instruções para agentes (português)
+├── CLAUDE.md              # Symlink para AGENTS.md
+├── index.html             # Página única (UI + carregamento dos scripts)
 ├── css/
-│   └── style.css         # Estilos da interface e dos 4 modelos
+│   └── style.css          # Estilos da interface e dos 4 modelos
 ├── js/
-│   ├── constants.js      # Constantes compartilhadas (símbolos bloqueados)
-│   ├── templates.js      # Renderização HTML + geração do PDF vetorial (pdfmake)
-│   ├── ats.js            # Análise ATS, keywords, pontuação
-│   ├── autoformat.js     # Normalização, datas, resumo, ordem estratégica
-│   └── app.js            # Lógica principal, estado, eventos, exportações
+│   ├── constants.js       # Constantes compartilhadas (símbolos bloqueados)
+│   ├── templates.js       # Renderização HTML + geração do PDF vetorial (pdfmake)
+│   ├── ats.js             # Análise ATS, keywords, pontuação
+│   ├── autoformat.js      # Normalização, datas, resumo, ordem estratégica
+│   └── app.js             # Lógica principal, estado, eventos, exportações
 ├── tests/
-│   └── run.js            # Suite de testes (sem dependências externas)
-└── package.json          # Script de teste: npm test
+│   └── run.js             # Suite de testes (sem dependências externas)
+├── docs/
+│   └── nodejs-best-practices.md  # Guia de práticas Node.js
+└── package.json           # Script de teste: npm test
 ```
 
 ## Clonando o projeto
@@ -119,7 +124,7 @@ Mentorei 3 desenvolvedores júnior
 - **Formação**: instituição, grau, curso e período.
 - **Idiomas**: idioma + nível (ex.: `Avançado (C1)`).
 - **Certificações**: nome, emissor e ano.
-- **Projetos**: nome, link e descrições em bullets.
+- **Projetos**: nome, link e descrições em bullets (mínimo 2 bullets por projeto).
 
 ### 5. Use a análise ATS
 
@@ -153,11 +158,27 @@ Tudo é salvo automaticamente no navegador (localStorage). Para começar do zero
 
 ## Histórico de versões
 
+### v1.3.0 — Dados reais e documentação
+
+- **Dados de exemplo atualizados**: substituídos pelos dados reais do desenvolvedor (Pedro Zeferino da Silva)
+- **Novos projetos na seção de exemplos**: 5 projetos com bullets detalhados
+  - Site de Portfólio (HTML5, CSS3, JavaScript puro)
+  - Portfólio Pessoal (React 19, Vite, TypeScript)
+  - Podcast Manager (Node.js, TypeScript)
+  - E-Commerce Platform (Java, POO)
+  - Credit Card Validator (.NET, C#)
+- **Formação acadêmica expandida**: 2 entradas (FAT + IFSP)
+- **Certificações atualizadas**: Oracle Next Education e Certificação Avançada em React
+- **Habilidades refinadas**: 16 tecnologias incluindo HTML, CSS, JavaScript, React, Git, GitHub, Figma, APIs REST
+- **Idiomas simplificados**: Português (Nativo) e Inglês (Básico)
+- **AGENTS.md traduzido**: documentação do agente agora em português
+- **Guia de práticas Node.js**: criado em `docs/nodejs-best-practices.md` com passo a passo
+
 ### v1.2.0 — Qualidade e robustez
 
 - **Novo módulo `js/constants.js`**: regex de símbolos bloqueados unificado (antes duplicado entre `ats.js` e `autoformat.js`, com risco de divergência)
 - **`defer` em todos os scripts** do `index.html` — carregamento não bloqueia o primeiro paint
-- **Sanitização do localStorage**: dados salvos corrompidos (arrays/objetos inválidos) não quebram mais o app; template inválidoExperiências descritas em bullets (6+) volta para o padrão
+- **Sanitização do localStorage**: dados salvos corrompidos (arrays/objetos inválidos) não quebram mais o app; template inválido volta para o padrão
 - **`renderForm` refatorado** em funções dedicadas por seção (`expCard`, `eduCard`, `sectionSkills`, etc.) — HTML idêntico ao original, manutenção muito mais fácil
 - **Migração completa de `var` → `const`/`let`** em todos os módulos
 - **Dados de exemplo enriquecidos**: 6+ bullets por experiência e 5 certificações — o exemplo pontua **100/100** na análise ATS
